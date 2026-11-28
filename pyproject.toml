@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentseeker"
+version = "1.0.0"
+description = "Minimal deterministic coding agent CLI with guardrails (rule-based, no LLM, offline)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "CyberBoy50"}]
+requires-python = ">=3.9"
+
+[project.scripts]
+agentseeker = "agentseeker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agentseeker*"]
